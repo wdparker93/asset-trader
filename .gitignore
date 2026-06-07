@@ -1,0 +1,8 @@
+.env
+state.json
+crypto_paper.json
+audit.jsonl
+# dashboard/data.json is intentionally tracked — it's the export artifact
+__pycache__/
+*.pyc
+.venv/

@@ -1,0 +1,17 @@
+{
+  "generated": "1970-01-01T00:00:00+00:00",
+  "arms": {
+    "stocks": {
+      "equity_curve": [],
+      "trades": [],
+      "signals": [],
+      "today": {}
+    },
+    "crypto": {
+      "equity_curve": [],
+      "trades": [],
+      "signals": [],
+      "today": {}
+    }
+  }
+}
